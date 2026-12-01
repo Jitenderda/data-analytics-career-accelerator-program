@@ -400,3 +400,104 @@ Based on the salary analysis, write one business observation that includes:
 2. The median salary
 3. The highest-paid employee
 4. One limitation of this salary analysis due to the small dataset size
+
+---
+
+## Day 6 Test
+
+### Question 1 of 10
+
+What was the objective of the EV Regional Sales Analysis project?
+
+Mention at least three types of information analyzed in the project.
+
+### Question 2 of 10
+
+The EV dataset contained 10 rows and 7 columns.
+
+What did these two numbers represent?
+
+Also name at least four columns from the dataset.
+
+### Question 3 of 10
+
+Why did we convert the `Sale_Date` column using `pd.to_datetime()`?
+
+What is the difference between storing a date as text and storing it as a proper date type?
+
+### Question 4 of 10
+
+What were the results of these calculations?
+
+```python
+ev_df["Revenue"].sum()
+```
+
+```python
+ev_df["Units_Sold"].sum()
+```
+
+```python
+ev_df["Customer_Rating"].mean()
+```
+
+### Question 5 of 10
+
+What did this code calculate?
+
+```python
+ev_df.groupby("Region")["Revenue"].sum()
+```
+
+Which region generated the highest total revenue, and what was the amount?
+
+### Question 6 of 10
+
+What did this code calculate?
+
+```python
+ev_df.groupby("Vehicle_Model")["Units_Sold"].sum()
+```
+
+Which vehicle model sold the highest number of units?
+
+### Question 7 of 10
+
+Explain the difference between these two calculations:
+
+```python
+ev_df["Revenue"].idxmax()
+```
+
+and
+
+```python
+Region_Revenue.idxmax()
+```
+
+Why did they produce different results?
+
+### Question 8 of 10
+
+How did we create the `Revenue_Per_Unit` column?
+
+What was the formula?
+
+Which vehicle model had the highest average revenue per unit?
+
+### Question 9 of 10
+
+What were the average customer ratings for A1, B1, and C1?
+
+Which model had the highest rating, and which had the lowest rating?
+
+### Question 10 of 10
+
+Write a business observation based on the regional revenue analysis.
+
+Your answer should mention:
+
+1. The highest-revenue region
+2. The lowest-revenue region
+3. One possible reason that needs investigation
+4. One practical recommendation
