@@ -233,13 +233,107 @@ The test helped me understand the difference between exploratory data analysis, 
 
 ---
 
-## Day 6 — Python Mini-Project
+## Day 6 — Python Mini-Project: EV Regional Sales Analysis
 
-### Topics planned
+### Project objective
 
-- Apply the complete data-analysis workflow
-- Inspect a larger dataset
-- Clean the data
-- Explore patterns and summaries
-- Create visualizations
-- Write business recommendations
+The objective of this project was to analyze EV sales data using Python and Pandas. The analysis compared vehicle models, regions, units sold, revenue, and customer ratings to identify sales patterns and provide practical business observations.
+
+### Business questions
+
+- Which region generated the highest revenue?
+- Which vehicle model sold the most units?
+- Which region generated the lowest revenue?
+- What was the average customer rating?
+- Which vehicle model generated the highest average revenue per unit?
+- Which vehicle model had the highest average customer rating?
+- What actions could improve regional and model performance?
+
+### Dataset overview
+
+- Records: 10 sales transactions
+- Columns: 7 initially
+- Date range: January to April 2023
+- Regions: Delhi, Noida, Gurugram, and Sonipat
+- Vehicle models: A1, B1, and C1
+- Missing values: 0
+
+### Data preparation
+
+- Inspected the shape and columns of the DataFrame.
+- Checked data types using `dtypes`.
+- Checked missing values using `isna().sum()`.
+- Converted `Sale_Date` from text to a proper date type using `pd.to_datetime()`.
+- Created a calculated column called `Revenue_Per_Unit`.
+
+### Overall results
+
+- Total revenue: 4,020,000
+- Total units sold: 130
+- Average customer rating: 4.24
+
+### Revenue by region
+
+| Region | Total Revenue | Revenue in Lakhs |
+|---|---:|---:|
+| Delhi | 1,450,000 | 14.5 |
+| Noida | 1,370,000 | 13.7 |
+| Gurugram | 780,000 | 7.8 |
+| Sonipat | 420,000 | 4.2 |
+
+### Units sold by vehicle model
+
+| Vehicle Model | Units Sold |
+|---|---:|
+| A1 | 71 |
+| C1 | 35 |
+| B1 | 24 |
+
+A1 sold the highest number of units.
+
+### Average revenue per unit
+
+| Vehicle Model | Average Revenue per Unit |
+|---|---:|
+| A1 | 30,000 |
+| B1 | 35,000 |
+| C1 | 30,000 |
+
+B1 generated the highest average revenue per unit.
+
+### Average customer rating by vehicle model
+
+| Vehicle Model | Average Rating |
+|---|---:|
+| A1 | 4.34 |
+| B1 | 4.25 |
+| C1 | 4.07 |
+
+A1 had the highest average customer rating, while C1 had the lowest.
+
+### Business observations
+
+Delhi generated the highest revenue at 14.5 lakhs, while Sonipat generated the lowest revenue at 4.2 lakhs. Noida was the second-highest region at 13.7 lakhs, which was close to Delhi's performance.
+
+A1 was the strongest-selling vehicle model by units sold. B1 had the highest average revenue per unit, which may indicate a higher average selling value.
+
+A1 had the highest average customer rating at 4.34, while C1 had the lowest rating at approximately 4.07. Customer feedback for C1 should be reviewed to identify possible areas for improvement.
+
+### Recommendations
+
+The business should maintain product availability and dealer support in Delhi and Noida because these regions generated the highest revenue. Sonipat should be studied further to understand whether lower revenue is related to demand, dealer performance, product availability, pricing, or promotional activity.
+
+Customer feedback for C1 should also be reviewed because it had the lowest average rating. The business should investigate the reasons before deciding on product, service, or marketing changes.
+
+### Important limitations
+
+- The dataset contains only 10 sales records.
+- The data covers only January to April 2023.
+- The dataset does not include costs, profit, dealer information, inventory, or detailed customer feedback.
+- The results are useful for practice but should not be treated as a complete business conclusion.
+
+### Day 6 reflection
+
+Today I applied the complete data-analysis workflow to an EV sales dataset. I inspected the data, checked missing values and data types, converted dates, calculated totals, grouped records, created a calculated column, built charts, and wrote business observations.
+
+I also learned that a single highest sale is different from the region with the highest total revenue. The analysis showed that calculations must match the exact business question being asked.
