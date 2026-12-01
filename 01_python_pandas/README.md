@@ -52,6 +52,28 @@ This folder contains my Python and Pandas learning work as part of the Data Anal
 - Analyzed date coverage and limitations
 - Identified the highest-paid employee
 
+  ### Day 6 — Python Mini-Project: EV Regional Sales Analysis
+
+- Completed an EV sales analysis using Python and Pandas.
+- Inspected the dataset and checked data quality.
+- Converted sale dates into proper date values.
+- Calculated total revenue, total units sold, and average customer rating.
+- Grouped revenue by region.
+- Grouped units sold by vehicle model.
+- Created a Revenue Per Unit calculated column.
+- Compared customer ratings by vehicle model.
+- Created bar charts for regional revenue and model ratings.
+- Wrote business observations and recommendations.
+
+### Day 6 Key Findings
+
+- Delhi generated the highest total revenue at 14.5 lakhs.
+- Sonipat generated the lowest total revenue at 4.2 lakhs.
+- A1 sold the highest number of units.
+- B1 had the highest average revenue per unit.
+- A1 had the highest average customer rating.
+- C1 had the lowest average customer rating.
+
 ## Files
 
 - `exercises/Week_1_Python_Data_Analysis.ipynb` — Notebook containing the code and analysis
