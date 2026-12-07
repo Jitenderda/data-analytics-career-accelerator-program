@@ -356,6 +356,118 @@ Score: 14/16 — 87.5%
 
 ## Day 5 Answers
 
+### Answer 1
+
+Exploratory Data Analysis, or EDA, is the process of examining, summarizing, and understanding a dataset before drawing conclusions or making business decisions.
+
+During EDA, we examine:
+
+- Number of rows and columns
+- Column names and data types
+- Missing values and duplicates
+- Average, minimum, maximum, and median values
+- Patterns and trends
+- Differences between groups
+- Unusual or extreme values
+- Limitations of the dataset
+
+### Answer 2
+
+```python
+df4_clean.describe()
+```
+
+provides a statistical summary of numerical columns.
+
+It can show:
+
+- Count
+- Mean
+- Standard deviation
+- Minimum value
+- 25th percentile
+- Median
+- 75th percentile
+- Maximum value
+
+It also included summary information for `Join_Date` because it had been converted to a proper date type.
+
+### Answer 3
+
+The mean is the arithmetic average. It is calculated by adding all values and dividing the total by the number of values.
+
+The median is the middle value after arranging the values in order.
+
+In our salary data:
+
+- Mean salary: 52,900
+- Median salary: 52,500
+
+The median can be more useful when the data contains unusually high or low values because it is less affected by extreme values.
+
+### Answer 4
+
+```python
+df4_clean["Join_Date"].dt.year
+```
+
+extracts the year from the `Join_Date` column.
+
+All five records returned:
+
+```text
+2023
+```
+
+### Answer 5
+
+```python
+df4_clean["Salary"].idxmax()
+```
+
+finds the index of the row containing the highest salary.
+
+We used that index with `.loc`:
+
+```python
+df4_clean.loc[highest_salary_index, ["Employee", "Salary"]]
+```
+
+This identified:
+
+```text
+Employee: Arjan
+Salary: 65000
+```
+
+### Answer 6
+
+The earliest joining date was:
+
+```text
+2023-01-15
+```
+
+The latest joining date was:
+
+```text
+2023-05-12
+```
+
+The data covered approximately five months, from January to May 2023.
+
+### Answer 7
+
+The dataset was limited for analyzing a complete yearly trend because it covered only five months of data.
+
+To analyze a complete calendar year, the remaining seven months would be needed. Data from multiple complete years would be even more useful for identifying seasonal and yearly patterns.
+
+### Answer 8
+
+The average salary was 52,900 and the median salary was 52,500. Arjan was the highest-paid employee with a salary of 65,000.
+
+However, the analysis was based on only five employees, so it may not represent the wider organization. The data also covered only five months, from January to May 2023, which limits yearly and seasonal analysis.
+
 ### Day 5 Result
 
 Score: 12/16 — 75%
@@ -368,7 +480,6 @@ Score: 12/16 — 75%
 - 55,000 was the 75th percentile.
 - `idxmax()` finds the row index of the maximum value.
 - A small sample size is also a limitation, not only a short date range.
-
 ---
 
 ## Day 6 Answers
