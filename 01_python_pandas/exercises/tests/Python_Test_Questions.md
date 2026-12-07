@@ -421,7 +421,11 @@ Also name at least four columns from the dataset.
 
 ### Question 3 of 10
 
-Why did we convert the `Sale_Date` column using `pd.to_datetime()`?
+Why did we convert the `Sale_Date` column using:
+
+```python
+pd.to_datetime()
+```
 
 What is the difference between storing a date as text and storing it as a proper date type?
 
