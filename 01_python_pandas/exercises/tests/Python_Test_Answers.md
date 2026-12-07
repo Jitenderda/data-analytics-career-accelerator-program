@@ -368,3 +368,122 @@ Score: 12/16 — 75%
 - 55,000 was the 75th percentile.
 - `idxmax()` finds the row index of the maximum value.
 - A small sample size is also a limitation, not only a short date range.
+
+---
+
+## Day 6 Answers
+
+### Answer 1
+
+The objective was to analyze EV sales data using Python and Pandas.
+
+The project examined regional revenue, units sold by vehicle model, revenue per unit, customer ratings by model, and sale dates.
+
+### Answer 2
+
+The dataset contained 10 rows and 7 columns.
+
+- The 10 rows represented individual sales records.
+- The 7 columns represented fields recorded for each sale.
+
+Examples of columns include `Region`, `Vehicle_Model`, `Units_Sold`, and `Revenue`.
+
+### Answer 3
+
+`pd.to_datetime()` converted `Sale_Date` from text into a proper date type.
+
+A text date is treated as ordinary characters and may not work correctly in date calculations. A proper date type can be sorted chronologically and used to extract years and months or calculate date differences.
+
+### Answer 4
+
+The results were:
+
+- Total revenue: 4,020,000
+- Total units sold: 130
+- Average customer rating: 4.24
+
+### Answer 5
+
+The code grouped sales by region and calculated total revenue for each region.
+
+Delhi generated the highest total revenue:
+
+```text
+1,450,000
+```
+
+This is equal to 14.5 lakhs.
+
+### Answer 6
+
+The code grouped sales by vehicle model and calculated total units sold for each model.
+
+A1 sold the highest number of units:
+
+```text
+71 units
+```
+
+### Answer 7
+
+```python
+ev_df["Revenue"].idxmax()
+```
+
+finds the index of the row containing the highest individual sale.
+
+```python
+Region_Revenue.idxmax()
+```
+
+finds the index label with the highest value in the grouped regional revenue result.
+
+The original DataFrame uses row numbers as index labels, while the grouped Series uses region names as index labels. Therefore, the second expression returns:
+
+```text
+Delhi
+```
+
+### Answer 8
+
+The calculated column was created using:
+
+```python
+ev_df["Revenue_Per_Unit"] = (
+    ev_df["Revenue"] / ev_df["Units_Sold"]
+)
+```
+
+The formula was:
+
+```text
+Revenue per unit = Revenue ÷ Units Sold
+```
+
+B1 had the highest average revenue per unit at 35,000.
+
+### Answer 9
+
+The average customer ratings were:
+
+- A1: 4.34
+- B1: 4.25
+- C1: approximately 4.07
+
+A1 had the highest average rating, while C1 had the lowest.
+
+### Answer 10
+
+Delhi generated the highest revenue at 14.5 lakhs, while Sonipat generated the lowest revenue at 4.2 lakhs. The business should investigate whether Sonipat’s lower performance is related to vehicle demand, product availability, dealer performance, pricing, or promotional activity. After identifying the main cause, the business could consider targeted dealer support or promotional activity.
+
+### Day 6 Result
+
+Score: 17.5/20 — 87.5%
+
+### Important corrections
+
+- Average customer ratings were analyzed by vehicle model, not by region.
+- Ten rows represented ten sales records, and seven columns represented seven fields.
+- `Region_Revenue.idxmax()` returned a region name because region names were the Series index labels.
+- A low-revenue result is a finding, not an explanation of its cause.
+- Recommendations should follow investigation of the underlying factors.
