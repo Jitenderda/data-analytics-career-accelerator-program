@@ -60,10 +60,10 @@ This folder contains my Python and Pandas learning work as part of the Data Anal
 - Calculated total revenue, total units sold, and average customer rating.
 - Grouped revenue by region.
 - Grouped units sold by vehicle model.
-- Created a Revenue Per Unit calculated column.
+- Created a `Revenue_Per_Unit` calculated column.
 - Compared customer ratings by vehicle model.
 - Created bar charts for regional revenue and model ratings.
-- Wrote business observations and recommendations.
+- Wrote business observations, recommendations, and limitations.
 
 ### Day 6 Key Findings
 
