@@ -22,6 +22,7 @@ My target is to transition into a Data Analyst role by building practical skills
 - [x] Python and Pandas — Day 3 completed
 - [x] Python and Pandas — Day 4 completed 
 - [x] Python and Pandas — Day 5 completed
+- [x] Python and Pandas — Day 6 completed
       
 ### Python files
 
