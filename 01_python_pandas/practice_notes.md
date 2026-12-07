@@ -237,22 +237,12 @@ The test helped me understand the difference between exploratory data analysis, 
 
 ### Project objective
 
-The objective of this project was to analyze EV sales data using Python and Pandas. The analysis compared vehicle models, regions, units sold, revenue, and customer ratings to identify sales patterns and provide practical business observations.
-
-### Business questions
-
-- Which region generated the highest revenue?
-- Which vehicle model sold the most units?
-- Which region generated the lowest revenue?
-- What was the average customer rating?
-- Which vehicle model generated the highest average revenue per unit?
-- Which vehicle model had the highest average customer rating?
-- What actions could improve regional and model performance?
+The objective of this project was to analyze EV sales data using Python and Pandas. The analysis compared revenue, units sold, customer ratings, vehicle models, and regions to identify sales patterns and areas requiring further investigation.
 
 ### Dataset overview
 
 - Records: 10 sales transactions
-- Columns: 7 initially
+- Initial columns: 7
 - Date range: January to April 2023
 - Regions: Delhi, Noida, Gurugram, and Sonipat
 - Vehicle models: A1, B1, and C1
@@ -260,11 +250,11 @@ The objective of this project was to analyze EV sales data using Python and Pand
 
 ### Data preparation
 
-- Inspected the shape and columns of the DataFrame.
+- Checked the shape and column names.
 - Checked data types using `dtypes`.
 - Checked missing values using `isna().sum()`.
 - Converted `Sale_Date` from text to a proper date type using `pd.to_datetime()`.
-- Created a calculated column called `Revenue_Per_Unit`.
+- Created a calculated column named `Revenue_Per_Unit`.
 
 ### Overall results
 
@@ -299,9 +289,9 @@ A1 sold the highest number of units.
 | B1 | 35,000 |
 | C1 | 30,000 |
 
-B1 generated the highest average revenue per unit.
+B1 had the highest average revenue per unit.
 
-### Average customer rating by vehicle model
+### Average customer rating
 
 | Vehicle Model | Average Rating |
 |---|---:|
@@ -315,25 +305,25 @@ A1 had the highest average customer rating, while C1 had the lowest.
 
 Delhi generated the highest revenue at 14.5 lakhs, while Sonipat generated the lowest revenue at 4.2 lakhs. Noida was the second-highest region at 13.7 lakhs, which was close to Delhi's performance.
 
-A1 was the strongest-selling vehicle model by units sold. B1 had the highest average revenue per unit, which may indicate a higher average selling value.
+A1 was the strongest-selling vehicle model by units sold. B1 had the highest average revenue per unit at 35,000.
 
-A1 had the highest average customer rating at 4.34, while C1 had the lowest rating at approximately 4.07. Customer feedback for C1 should be reviewed to identify possible areas for improvement.
+A1 had the highest average customer rating at 4.34, while C1 had the lowest rating at approximately 4.07. Customer feedback for C1 should be reviewed to understand the lower rating.
 
 ### Recommendations
 
-The business should maintain product availability and dealer support in Delhi and Noida because these regions generated the highest revenue. Sonipat should be studied further to understand whether lower revenue is related to demand, dealer performance, product availability, pricing, or promotional activity.
+The business should maintain product availability and dealer support in Delhi and Noida. For Sonipat, the business should investigate demand, product availability, dealer performance, pricing, and promotional activity before deciding on further action.
 
-Customer feedback for C1 should also be reviewed because it had the lowest average rating. The business should investigate the reasons before deciding on product, service, or marketing changes.
+Customer feedback for C1 should also be reviewed. Any product or service changes should be based on the feedback rather than assumptions.
 
-### Important limitations
+### Limitations
 
 - The dataset contains only 10 sales records.
 - The data covers only January to April 2023.
-- The dataset does not include costs, profit, dealer information, inventory, or detailed customer feedback.
-- The results are useful for practice but should not be treated as a complete business conclusion.
+- The dataset does not include costs, profit, inventory, dealer information, or detailed customer feedback.
+- The results are suitable for practice but should not be treated as a complete business conclusion.
 
 ### Day 6 reflection
 
 Today I applied the complete data-analysis workflow to an EV sales dataset. I inspected the data, checked missing values and data types, converted dates, calculated totals, grouped records, created a calculated column, built charts, and wrote business observations.
 
-I also learned that a single highest sale is different from the region with the highest total revenue. The analysis showed that calculations must match the exact business question being asked.
+I also learned that the highest individual sale is different from the region with the highest total revenue. The calculation must match the exact business question being asked.
